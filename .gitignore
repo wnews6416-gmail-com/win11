@@ -1,0 +1,6 @@
+# Windows disk image and shared files live in the Codespace workspace only.
+# Never commit them to git.
+.devcontainer/windows/
+.devcontainer/shared/
+windows/
+shared/
